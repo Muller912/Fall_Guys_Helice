@@ -36,5 +36,6 @@ public class MovimientoHelice : MonoBehaviour
         }
         if (col.gameObject.name == "Jugador")
         rotationspeed = 0f;
+        Destroy(col.gameObject);
     }
 }
